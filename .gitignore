@@ -1,0 +1,20 @@
+# ---- Python 运行环境（install.bat 自动创建，约 200MB，不进仓库）----
+backend/.venv/
+__pycache__/
+*.pyc
+
+# ---- 本机配置（含数据目录、端口；首次启动自动生成）----
+backend/config.json
+
+# ---- 数据与测试产物（照片/数据库只放在数据目录，永不进仓库）----
+*.db
+*.db-wal
+*.db-shm
+.repro*
+.test_data/
+test_photos/
+*.log
+
+# ---- 系统杂项 ----
+Thumbs.db
+.DS_Store

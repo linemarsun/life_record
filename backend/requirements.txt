@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.29
+SQLAlchemy>=2.0
+pillow>=10.3
+pillow-heif>=0.13
+imageio-ffmpeg>=0.5
+ExifRead>=3.0
+python-multipart>=0.0.9

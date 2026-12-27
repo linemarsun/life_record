@@ -1,0 +1,6 @@
+# 换行符规则（本机 Windows 运行，后续 NAS/Linux 部署）：文本文件仓库内统一 LF
+* text=auto
+# Windows 批处理必须是 CRLF
+*.bat text eol=crlf
+# 以后的 Linux 脚本必须是 LF
+*.sh text eol=lf
